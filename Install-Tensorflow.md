@@ -38,6 +38,7 @@ ln -s nccl_2.4.2-1+cuda9.2_ppc64le nccl2
 
 ```
 export CUDNN_DIR=$CUDA_DIR
+```
 
 ## Install Tensorflow
 ```
